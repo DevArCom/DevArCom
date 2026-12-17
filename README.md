@@ -26,8 +26,7 @@ A lightweight PDF reader for the web and the desktop (Tauri v2), built for Arabi
 - **RTL / LTR support:** the interface switches between Arabic and English instantly, and PDF pages are never mirrored, so Arabic documents keep reading right to left.
 - **Web + Desktop:** runs in the browser and as a native desktop app powered by Tauri v2.
 
-<!-- Remove the "Coming Soon" badge once the repository is public. -->
-**Repository:** [DevArCom/waraqa](https://github.com/DevArCom/waraqa) ![Coming Soon](https://img.shields.io/badge/Coming_Soon-F2C94C?style=flat-square)
+**Repository:** [DevArCom/waraqa](https://github.com/DevArCom/waraqa) · **Download:** [latest release](https://github.com/DevArCom/waraqa/releases/latest) for Windows, macOS and Linux
 
 ## Tech Stack · التقنيات
 
