@@ -17,9 +17,10 @@
 
 ### Waraqa · ورقة
 
-A lightweight PDF reader for the web and the desktop (Tauri v2), built for Arabic from day one.
-
-<p dir="rtl">قارئ PDF خفيف للويب وسطح المكتب، مصمَّم للعربية منذ اليوم الأول.</p>
+<p>
+A lightweight PDF reader for the web and the desktop (Tauri v2), built for Arabic from day one.<br />
+<span dir="rtl">قارئ PDF خفيف للويب وسطح المكتب، مصمَّم للعربية منذ اليوم الأول.</span>
+</p>
 
 - **Arabic search & copy, fixed:** repairs the garbled Arabic text many PDFs produce, so search finds what you type and copied text pastes correctly.
 - **RTL / LTR support:** the interface switches between Arabic and English instantly, and PDF pages are never mirrored, so Arabic documents keep reading right to left.
